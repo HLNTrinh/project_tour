@@ -1,0 +1,128 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --vt-primary: #0284C7;
+    --vt-primary-dark: #0369A1;
+    --vt-primary-light: #E0F2FE;
+    --vt-orange: #F97316;
+    --vt-orange-hover: #EA580C;
+    --vt-navy: #0F172A;
+    --vt-muted: #475569;
+    --vt-bg: #F8FAFC;
+    --vt-surface: #FFFFFF;
+    --vt-border: #E2E8F0;
+    --vt-outline: #CBD5E1;
+    --vt-success: #15803D;
+    --vt-success-bg: #DCFCE7;
+    --vt-warning: #B45309;
+    --vt-warning-bg: #FEF3C7;
+    --vt-error: #B91C1C;
+    --vt-error-bg: #FEE2E2;
+  }
+
+  body {
+    font-family: 'Be Vietnam Pro', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    background-color: #F8FAFC;
+    color: #0F172A;
+    font-size: 14px;
+    line-height: 22px;
+  }
+}
+
+.font-mono-vt {
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.vt-card {
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  border-radius: 16px;
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.06);
+  transition: transform 150ms ease-out, box-shadow 150ms ease-out, border-color 150ms ease-out;
+}
+
+.vt-card-hover:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px -5px rgba(15, 23, 42, 0.08);
+  border-color: #BAE6FD;
+}
+
+.vt-panel {
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  border-radius: 12px;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+}
+
+.vt-input {
+  width: 100%;
+  background: #FFFFFF;
+  border: 1px solid #CBD5E1;
+  border-radius: 12px;
+  padding: 9px 12px;
+  font-size: 14px;
+  color: #0F172A;
+  outline: none;
+  transition: border-color 150ms ease, box-shadow 150ms ease;
+}
+
+.vt-input:focus {
+  border-color: #0284C7;
+  box-shadow: 0 0 0 3px rgba(2, 132, 199, 0.14);
+}
+
+.vt-btn-orange {
+  background: #F97316;
+  color: #FFFFFF;
+  font-weight: 600;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: background 150ms ease-out, transform 120ms ease;
+}
+
+.vt-btn-orange:hover {
+  background: #EA580C;
+}
+
+.vt-btn-blue {
+  background: #0369A1;
+  color: #FFFFFF;
+  font-weight: 600;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: background 150ms ease-out;
+}
+
+.vt-btn-blue:hover {
+  background: #075985;
+}
+
+.vt-btn-outline {
+  background: #FFFFFF;
+  color: #0F172A;
+  border: 1px solid #CBD5E1;
+  font-weight: 600;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: background 150ms ease-out, border-color 150ms ease-out;
+}
+
+.vt-btn-outline:hover {
+  background: #F8FAFC;
+  border-color: #94A3B8;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #FFFFFF !important;
+  }
+}
